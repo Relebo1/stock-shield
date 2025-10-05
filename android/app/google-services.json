@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "692250426910",
+    "project_id": "stockshield-6d67e",
+    "storage_bucket": "stockshield-6d67e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692250426910:android:4826b76aecb5f3ca24780f",
+        "android_client_info": {
+          "package_name": "com.example.stock_shield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApTyT8B1oGR70fRoMWbKHqGAHfTlGXb4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
